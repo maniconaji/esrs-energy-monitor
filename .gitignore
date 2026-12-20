@@ -1,0 +1,40 @@
+# Secrets & local configuration (NEVER commit)
+.env
+
+# Python / Conda / Miniforge caches & virtualenvs
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Raw & interim downloaded datasets (keep data/reference/ versioned in Git)
+data/raw/
+data/interim/
+
+# Power BI temporary / local cache files
+*.pbit.tmp
+powerbi/**/.pbi/localSettings.json
+powerbi/**/cache.abf
+
+# dbt build artifacts
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+dbt/target/
+dbt/logs/

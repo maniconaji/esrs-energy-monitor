@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "esrs-energy-monitor"
+version = "0.1.0"
+description = "Austria & EU Decarbonization & ESRS E1 Monitor (Python ETL -> PostgreSQL -> Power BI)"
+authors = [{ name = "Manuel Huerta Quian" }]
+requires-python = ">=3.12"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 99
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+extend-select = ["I", "UP", "B"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["esrs_monitor"]
+force-sort-within-sections = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

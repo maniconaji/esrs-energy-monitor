@@ -1,0 +1,40 @@
+version: 2
+
+models:
+  - name: mart_esrs_e1_country_summary
+    description: Annual electricity generation, demand, and carbon intensity for AT, DE, CH, and EU.
+    columns:
+      - name: country_code
+        tests:
+          - not_null
+          - accepted_values:
+              values: ["AT", "DE", "CH", "EU"]
+      - name: year
+        tests: [not_null]
+
+  - name: mart_austria_eag_targets
+    description: Austria statutory EAG 2030 renewable electricity target tracker (100% consumption balance).
+    columns:
+      - name: year
+        tests: [not_null, unique]
+      - name: eag_consumption_balance_pct
+        tests: [not_null]
+
+  - name: mart_ets_fit_for_55
+    description: EU ETS stationary verified emissions vs. free allowances and Fit-for-55 (-62% by 2030 vs. 2005).
+    columns:
+      - name: country_code
+        tests:
+          - not_null
+          - accepted_values:
+              values: ["AT", "DE", "EU"]
+      - name: verified_emissions_mtco2e
+        tests: [not_null]
+
+  - name: mart_scope2_scenarios
+    description: Official Austrian Scope 2 corporate scenarios (Umweltbundesamt + E-Control, ESRS E1-6).
+    columns:
+      - name: year
+        tests: [not_null, unique]
+      - name: loc_direct_tco2e_per_1000mwh
+        tests: [not_null]

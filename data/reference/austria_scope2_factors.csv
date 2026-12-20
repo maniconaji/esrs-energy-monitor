@@ -1,0 +1,5 @@
+country_code,year,location_direct_gco2e_kwh,location_upstream_gco2e_kwh,location_total_gco2e_kwh,market_supplier_mix_gco2_kwh,market_go_renewable_gco2_kwh,location_source,market_source,notes
+AT,2021,182.0,44.0,226.0,57.00,0.0,Umweltbundesamt Austria REP-0888 (Stromaufbringung),E-Control Stromkennzeichnungsbericht (Berichtsjahr 2021),Full-disclosure regime: AIB publishes no Austria residual mix; E-Control supplier mix used
+AT,2022,167.0,42.0,209.0,77.00,0.0,Umweltbundesamt Austria REP-0948 (Stromaufbringung),E-Control Stromkennzeichnungsbericht (Berichtsjahr 2022),Full-disclosure regime: AIB publishes no Austria residual mix; E-Control supplier mix used
+AT,2023,123.0,29.0,152.0,61.68,0.0,Umweltbundesamt Austria REP-0989 (Stromaufbringung),E-Control Strom- und Gaskennzeichnungsbericht 2024 (Berichtsjahr 2023),Full-disclosure regime: AIB publishes no Austria residual mix; E-Control supplier mix used
+AT,2024,123.0,29.0,152.0,50.24,0.0,Umweltbundesamt Austria REP-0989 (2023 latest carried forward),E-Control Strom- und Gaskennzeichnungsbericht 2025 (Berichtsjahr 2024),2024 UBA factor not yet finalized; latest official 2023 UBA value carried forward per GHG Protocol

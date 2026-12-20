@@ -1,0 +1,17 @@
+name: esrs_energy_monitor
+version: "1.0.0"
+config-version: 2
+
+profile: esrs_energy_monitor
+
+model-paths: ["models"]
+macro-paths: ["macros"]
+
+models:
+  esrs_energy_monitor:
+    staging:
+      +schema: staging
+      +materialized: view
+    marts:
+      +schema: marts
+      +materialized: table

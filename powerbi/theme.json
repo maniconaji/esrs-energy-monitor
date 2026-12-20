@@ -1,0 +1,33 @@
+{
+  "name": "ESRS Energy Monitor Editorial",
+  "dataColors": [
+    "#154360",
+    "#1E8449",
+    "#2471A3",
+    "#2E86C1",
+    "#52BE80",
+    "#D35400",
+    "#7F8C8D",
+    "#A93226"
+  ],
+  "background": "#F8FAFC",
+  "foreground": "#0F172A",
+  "tableAccent": "#154360",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 14,
+      "color": "#154360"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Bold",
+      "fontSize": 24,
+      "color": "#154360"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#475569"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    description: Raw open energy & emissions datasets ingested by Python ETL
+    tables:
+      - name: ember_electricity
+        description: Ember global monthly electricity generation, demand & CO2 intensity (AT, DE, CH, EU)
+      - name: energy_charts_at_monthly
+        description: Fraunhofer ISE Energy-Charts Austrian monthly net generation (QA cross-validation)
+      - name: eu_ets_emissions
+        description: EEA / EU Union Registry verified stationary emissions & free allowances (2005-2025)
+
+  - name: reference_marts
+    schema: marts
+    description: Curated dimensions and official Austrian Scope 2 emission factors
+    tables:
+      - name: dim_country
+      - name: dim_date
+      - name: fact_scope2_factors
+        description: Official Umweltbundesamt Austria (location-based) & E-Control (market-based) factors
